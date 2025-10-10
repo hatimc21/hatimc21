@@ -32,15 +32,24 @@
 
 ### 🎯 Notable Projects
 
-#### [Sweatz Fitness App](https://github.com/hatimc21/Sweatz_Fitness_App)
-- 💪 Comprehensive fitness platform with AI assistance
-- 🔧 Built with Python/Flask, MongoDB, JWT authentication
-- 📱 Features workout tracking, nutrition planning, and smartwatch integration
+#### [multi_camera_calibration_tool](https://github.com/hatimc21/multi_camera_calibration_tool)
+**Advanced calibration toolkit for multi-camera setups**
+- Built primarily in Python, with C/C++/Fortran integrations for performance.
+- Enables robust computer vision workflows in robotics and autonomous systems.
+- Demonstrates expertise in scientific programming and hardware interfacing.
 
-#### [Review Website](https://github.com/hatimc21/review_website)
-- 🌐 Modern review platform built with Angular
-- 💻 Implements TypeScript and responsive design
-- 🎨 Custom styling with dedicated font implementation
+#### [AscendantArms](https://github.com/hatimc21/AscendantArms)
+**Legendary evolving weapons for Minecraft servers**
+- 100% Java plugin with a mastery and spell system for deep gameplay customization.
+- Adds progression, strategy, and replayability to Spigot/PaperMC environments.
+- Showcases game design, plugin architecture, and creative mechanics.
+
+#### [sheet-to-json-api](https://github.com/hatimc21/sheet-to-json-api)
+**Turn spreadsheets into live JSON REST APIs**
+- Developed in TypeScript, perfect for modern web and backend integration.
+- Simplifies automation by streaming data from spreadsheets to apps and services.
+- Highlights modern API design and frontend-backend interoperability.
+
 
 ### 📊 GitHub Stats
 
